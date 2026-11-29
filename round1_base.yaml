@@ -1,0 +1,67 @@
+project:
+  name: anveshak_r1
+  seed: 42
+  deterministic: true
+  allow_pretrained_weights: false
+  allow_open_vocabulary: false
+
+paths:
+  output_root: ./outputs
+  official_validator: ./data/round1/round1/validate_predictions.py
+
+detector:
+  architecture: anveshak_c2f_pan_etf
+  width: 32
+  neck_ch: 96
+  emb_dim: 128
+  max_slots: 64          # 40 Round-1 classes + 10 Round-2 classes + spare, ETF-reserved from stage 1
+
+train:
+  native: true           # train on native-resolution crops of the 1024 tiles, evaluate on full 1024 tiles
+  tile_side: 1024
+  image_size: 512        # training crop side
+  min_vis: 0.4
+  optimizer: adamw
+  weight_decay: 0.05
+  warmup_iters: 300
+  grad_clip: 5.0
+  ema_decay: 0.999
+  mosaic_p: 0.5            # native-scale 2x2 mosaic (objects keep their pixel size)
+  copy_paste_p: 0.3        # paste rare-class instances (inverse-frequency sampling)
+  scale_jitter: [0.75, 1.25]
+  mosaic_off_last_epochs: 2
+  amp: true                # fp16 autocast + GradScaler
+  grad_accum: 4            # micro-batch 4 x 4 = effective batch 16
+  val_frac: 0.1
+  rfs_t: 0.1               # repeat-factor sampling threshold (lower = stronger rare-class boost)
+  num_workers: 0
+  # batch 4 avoids the GPU OOM seen at batch 8 on the 6 GB card
+
+loss:
+  tal_topk: 10
+  w_cls: 1.0
+  w_box: 2.0
+  w_obj: 1.0
+  mine_cap: 3
+  mine_obj_thr: 0.5
+  mine_cls_thr: 0.3
+  ignore_negative_weight: 0.2
+  distill_feat: 0.5
+  distill_resp: 1.0
+  mine_unknown_after_frac: 0.3
+
+open_world:
+  conformal_alpha: 0.10   # <=10% of known objects may be flagged unknown (split-conformal guarantee)
+  known_min: 0.005
+  max_known: 600
+  max_unknown: 50
+  nms_known: 0.6
+  nms_unknown: 0.5
+  protect: 0.1
+  tta_flip: true
+
+incremental:
+  backbone_lr_mult: 1.0
+  pseudo_label_thr: 0.5
+  replay_per_class: 0
+  merge_alpha: 0.0

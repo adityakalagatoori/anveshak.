@@ -1,0 +1,25 @@
+[round1_set_a] classes=30 (old=0) params=3.10M dev=cuda
+[round1_set_a] ep 1/20 50s it=40 loss=74.157 cls=18.826 box=0.642 obj=54.047 feat=0.000 resp=0.000
+[W1121 23:14:09.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 469762048 bytes (free: 0, total: 0).
+Traceback (most recent call last):
+  File "c:\Users\adity\Desktop\ANVESHAK\train_round1.py", line 226, in <module>
+    main()
+  File "c:\Users\adity\Desktop\ANVESHAK\train_round1.py", line 199, in main
+    cal = conformal_unknown_threshold(final, val_ds, eval_side, dev, alpha=cfg["open_world"]["conformal_alpha"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adity\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\adity\Desktop\ANVESHAK\engine.py", line 161, in conformal_unknown_threshold
+    ious = box_iou(out["boxes"][j], torch.from_numpy(gb).to(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adity\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\ops\boxes.py", line 389, in box_iou
+    inter, union = _box_inter_union(boxes1, boxes2, fmt=fmt)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adity\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\ops\boxes.py", line 345, in _box_inter_union
+    union = area1[..., None] + area2[..., None, :] - inter
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+TEST_DONE

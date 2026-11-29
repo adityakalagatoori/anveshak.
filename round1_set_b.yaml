@@ -1,0 +1,12 @@
+inherits: ./round1_base.yaml
+stage: round1_set_b_fewshot
+num_known_classes: 40
+resume_checkpoint: ./outputs/checkpoints/r1_ckpt_after_set_a.pt
+save_checkpoint: ./outputs/checkpoints/r1_ckpt_final.pt
+epochs: 8
+batch_size: 8
+lr: 0.0005
+incremental:
+  backbone_lr_mult: 0.1
+  replay_per_class: 10
+  merge_alpha: 0.0

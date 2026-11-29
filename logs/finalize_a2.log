@@ -1,0 +1,7 @@
+loaded epoch 10 weights, 30 classes
+held-out tiles: 965
+calibration: {'unknown': 0.46897920966148376, 'n_cal': 70033, 'alpha': 0.1, 'empirical_known_flag_rate': 0.09998143732240515}
+HELD-OUT Set A: {'mAP_K': 0.049902, 'U_Rec': 0.0, 'U_Prec': 0.0, 'U_F1': 0.0, 'OE_Score': 0.0}
+per-class AP: {'g53ktwtqo6v': 0.13, '96riulz0zvo': 0.0, 'skemv4dvxc7': 0.017, 'xvoincbmb42': 0.0, 'o4crg3ag82w': 0.0, 'jww9d410omp': 0.0, '069wa24mde3': 0.0, '4sptj80bvcz': 0.0, 'ci914dy70uq': 0.0, 'y9apdit2y41': 0.0, 'p55s511cysh': 0.0, 'jawayrw5297': 0.007, 'ffx0247nfiw': 0.005, 'z7nu4z33dso': 0.0, 'e6t3x2t65v4': 0.006, 'zgybjlga9ti': 0.001, '9low6xa8q8c': 0.008, 'sexxkfu6417': 0.003, '5ybyfcxlqmt': 0.049, 'mk6ikfy1yt2': 0.108, 'jy6hz4dfl2n': 0.01, 'bb86sjpmpbo': 0.018, 'j6yvz6udoms': 0.001, '62q5gbazvqv': 0.009, '08pke08qywd': 0.001, 'tmxh1pmfl4h': 0.014, 'qc8qjxp16ky': 0.123, 'e0l0hksz3i4': 0.023, 'o1f7fks8if4': 0.558, 'uap2j6grlou': 0.404}
+saved outputs\checkpoints\r1_ckpt_after_set_a.pt
+FIN_DONE

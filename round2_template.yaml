@@ -1,0 +1,13 @@
+# Round 2 (on-site): continue from the VERIFIED Round 1 checkpoint. Class file = 40 Round-1 labels + 10 Round-2 labels
+# (same order), i.e. 50 classes. The 10 Round-2 labels are released on-site.
+inherits: ./round1_base.yaml
+stage: round2_fewshot
+num_known_classes: 50
+resume_checkpoint: ./outputs/checkpoints/r1_ckpt_final.pt
+save_checkpoint: ./outputs/checkpoints/r2_ckpt_final.pt
+epochs: 6
+batch_size: 8
+lr: 0.0005
+incremental:
+  backbone_lr_mult: 0.1
+  replay_per_class: 10

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+external/
+outputs/
+*.npy
+*_last.pt

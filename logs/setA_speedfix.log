@@ -1,0 +1,24 @@
+[round1_set_a] classes=30 (old=0) params=3.10M dev=cuda
+[round1_set_a] ep 1/20 494s it=543 loss=16.341 cls=2.058 box=0.467 obj=13.348 feat=0.000 resp=0.000
+[round1_set_a] ep 2/20 1008s it=1086 loss=6.112 cls=0.706 box=0.344 obj=4.718 feat=0.000 resp=0.000
+[round1_set_a] ep 3/20 1526s it=1629 loss=5.008 cls=0.679 box=0.310 obj=3.709 feat=0.000 resp=0.000
+[round1_set_a] ep 4/20 2041s it=2172 loss=4.389 cls=0.656 box=0.291 obj=3.150 feat=0.000 resp=0.000
+[round1_set_a] ep 5/20 2560s it=2715 loss=4.215 cls=0.652 box=0.281 obj=3.000 feat=0.000 resp=0.000
+[round1_set_a] ep 6/20 3078s it=3258 loss=3.907 cls=0.625 box=0.273 obj=2.736 feat=0.000 resp=0.000
+[round1_set_a] ep 7/20 3602s it=3801 loss=3.705 cls=0.621 box=0.264 obj=2.557 feat=0.000 resp=0.000
+[round1_set_a] ep 8/20 4145s it=4344 loss=3.456 cls=0.599 box=0.260 obj=2.337 feat=0.000 resp=0.000
+[round1_set_a] ep 9/20 4698s it=4887 loss=3.360 cls=0.590 box=0.257 obj=2.256 feat=0.000 resp=0.000
+[round1_set_a] ep 10/20 5245s it=5430 loss=3.287 cls=0.589 box=0.253 obj=2.191 feat=0.000 resp=0.000
+[round1_set_a] ep 11/20 5784s it=5973 loss=3.314 cls=0.600 box=0.249 obj=2.217 feat=0.000 resp=0.000
+[round1_set_a] ep 12/20 6371s it=6516 loss=3.162 cls=0.577 box=0.247 obj=2.091 feat=0.000 resp=0.000
+[round1_set_a] ep 13/20 6962s it=7059 loss=3.078 cls=0.571 box=0.244 obj=2.019 feat=0.000 resp=0.000
+[round1_set_a] ep 14/20 7552s it=7602 loss=3.024 cls=0.572 box=0.240 obj=1.972 feat=0.000 resp=0.000
+[round1_set_a] ep 15/20 8163s it=8145 loss=2.997 cls=0.564 box=0.238 obj=1.957 feat=0.000 resp=0.000
+[round1_set_a] ep 16/20 8795s it=8688 loss=2.931 cls=0.556 box=0.238 obj=1.899 feat=0.000 resp=0.000
+[round1_set_a] ep 17/20 9418s it=9231 loss=2.920 cls=0.555 box=0.238 obj=1.889 feat=0.000 resp=0.000
+[round1_set_a] ep 18/20 9974s it=9774 loss=2.919 cls=0.558 box=0.236 obj=1.889 feat=0.000 resp=0.000
+[round1_set_a] ep 19/20 10777s it=10317 loss=3.048 cls=0.579 box=0.231 obj=2.007 feat=0.000 resp=0.000
+[round1_set_a] ep 20/20 11220s it=10860 loss=3.089 cls=0.593 box=0.232 obj=2.032 feat=0.000 resp=0.000
+conformal unknown threshold={'unknown': 0.4771823585033417, 'n_cal': 70256, 'alpha': 0.1, 'empirical_known_flag_rate': 0.09997722614438624} | val mAP_K=0.045489 U-F1=0.0 OE=0.0
+saved outputs\checkpoints\r1_ckpt_after_set_a.pt
+SETA_FINISHED

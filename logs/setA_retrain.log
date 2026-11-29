@@ -1,0 +1,6 @@
+[round1_set_a] classes=30 (old=0) params=3.10M dev=cuda
+[round1_set_a] ep 1/20 795s it=543 loss=16.325 cls=2.065 box=0.469 obj=13.322 feat=0.000 resp=0.000
+[round1_set_a] ep 2/20 1482s it=1086 loss=6.231 cls=0.709 box=0.344 obj=4.834 feat=0.000 resp=0.000
+[round1_set_a] ep 3/20 2140s it=1629 loss=4.974 cls=0.673 box=0.309 obj=3.683 feat=0.000 resp=0.000
+[round1_set_a] ep 4/20 2750s it=2172 loss=4.388 cls=0.657 box=0.291 obj=3.150 feat=0.000 resp=0.000
+SETA_FINISHED

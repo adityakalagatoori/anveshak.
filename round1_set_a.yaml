@@ -1,0 +1,8 @@
+inherits: ./round1_base.yaml
+stage: round1_set_a
+num_known_classes: 30
+resume_checkpoint: null
+save_checkpoint: ./outputs/checkpoints/r1_ckpt_after_set_a.pt
+epochs: 20
+batch_size: 4
+lr: 0.001
